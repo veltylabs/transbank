@@ -3,23 +3,23 @@ module github.com/veltylabs/transbank
 go 1.27.4
 
 require (
-	github.com/veltylabs/payment_manager v0.4.85
+	github.com/veltylabs/payment_manager v0.4.86
 	webtyp.com/fetch v0.1.34
 	webtyp.com/fmt v1.0.5
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.30
-	webtyp.com/router v0.5.16
+	webtyp.com/router v0.5.17
 )
 
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.27 // indirect
+	webtyp.com/crud v0.0.28 // indirect
 	webtyp.com/ddl v0.0.62 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/dom v0.13.35 // indirect
 	webtyp.com/escape v0.1.0 // indirect
-	webtyp.com/events v0.1.15 // indirect
+	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.3 // indirect
@@ -31,5 +31,5 @@ require (
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.9 // indirect
 	webtyp.com/time v0.6.8 // indirect
-	webtyp.com/view v0.6.107 // indirect
+	webtyp.com/view v0.6.113 // indirect
 )

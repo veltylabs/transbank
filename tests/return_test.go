@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"webtyp.com/model"
-	"webtyp.com/router/mock"
+	"webtyp.com/router/backend/mock"
 
 	paymentmanager "github.com/veltylabs/payment_manager"
 	"github.com/veltylabs/transbank"
