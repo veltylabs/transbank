@@ -3,7 +3,7 @@ module github.com/veltylabs/transbank
 go 1.27.4
 
 require (
-	github.com/veltylabs/payment_manager v0.4.152
+	github.com/veltylabs/payment_manager v0.4.153
 	webtyp.com/fetch v0.1.36
 	webtyp.com/fmt v1.0.6
 	webtyp.com/json v0.5.40
@@ -28,7 +28,7 @@ require (
 	webtyp.com/input v0.2.26 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/lang v0.1.30 // indirect
-	webtyp.com/money v0.2.15 // indirect
+	webtyp.com/money v0.2.16 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.13.0 // indirect
 	webtyp.com/securityevent v0.0.16 // indirect
